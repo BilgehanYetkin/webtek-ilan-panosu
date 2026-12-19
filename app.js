@@ -1,5 +1,7 @@
 // app.js: ilanlar.json dosyasını okur ve ilanları kart olarak sayfaya basar.
-// Sayfayı Live Server ile açın. file:// ile açılan sayfada fetch çalışmaz.
+// Sayfayı Live Server ile açın. file:// ile açılan sayfada fetch ve modüller çalışmaz.
+
+import { ilanlariGetir } from "./veri.js";
 
 const ADRES = "ilanlar.json";
 const DEPO_ANAHTARI = "basvuracaklarim";
@@ -88,12 +90,7 @@ function suzVeCiz() {
 async function baslat() {
   durum("yukleniyor", "İlanlar yükleniyor…");
   try {
-    const yanit = await fetch(ADRES);
-
-    if (!yanit.ok) throw new Error(`HTTP ${yanit.status}`);
-
-    ilanlar = await yanit.json();
-
+    ilanlar = await ilanlariGetir(ADRES);
     suzVeCiz();
   } catch (hata) {
     durum("hata", "İlanlar yüklenemedi: " + hata.message);
