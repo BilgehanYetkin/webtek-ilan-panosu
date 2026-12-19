@@ -98,6 +98,20 @@ a {
   color: var(--basari);
 }
 
+.denetimler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.denetimler > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1 1 220px;
+}
+
 #ilanlar {
   list-style: none;
   margin: 1rem 0 0;
