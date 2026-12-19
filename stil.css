@@ -105,6 +105,29 @@ a {
   margin-bottom: 1rem;
 }
 
+.bolum-baslik {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.bolum-baslik h2 {
+  margin: 0;
+}
+
+#liste-sayisi {
+  margin: 0;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background-color: var(--ana-acik);
+  color: var(--ana);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
 .denetimler > div {
   display: flex;
   flex-direction: column;
@@ -140,6 +163,22 @@ a {
 .kart p {
   margin: 0;
   font-size: 0.95rem;
+}
+
+.basvur {
+  margin-top: auto;
+  padding: 0.5rem 0.95rem;
+  font-size: 0.9rem;
+}
+
+.basvur[data-secili="evet"] {
+  background-color: var(--yuzey);
+  color: var(--ana);
+  border: 1px solid var(--ana);
+}
+
+.basvur[data-secili="evet"]:hover {
+  background-color: var(--ana-acik);
 }
 
 #basvuru {
